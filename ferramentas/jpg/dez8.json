@@ -1,0 +1,476 @@
+[
+ {
+  "ticker": "CRWD",
+  "resultados": [
+   "3.º trimestre fiscal de 2027 (reportado a 23 nov): receita de **$1,58 mil M** (+28%) contra $1,5 mil M esperados. EPS ajustado de **$0,34** contra $0,31. Pelas regras contabilísticas (GAAP) o lucro foi de **$24,9 M**, ou $0,02 por ação.",
+   "O resultado operacional foi de **−$0,8 M**: o lucro contabilístico vem em boa parte dos juros do dinheiro em caixa. É o quarto trimestre seguido com lucro contabilístico, mas muito pequeno.",
+   "Anunciou a compra da Zscaler por cerca de **$43,9 mil M**, paga em ações (1,135 ações CrowdStrike por cada ação Zscaler). Traz diluição e risco de integração."
+  ],
+  "negocio": "Vende software de cibersegurança na nuvem (plataforma Falcon) que protege os computadores e servidores das empresas contra ataques informáticos. 95% da receita são subscrições. É uma das líderes do setor.",
+  "moat": [
+   "**Bom:** receita de subscrições que se repete e margem bruta de 75,5%.",
+   "**Bom:** crescimento de 35% ao ano em 4 anos e dinheiro em caixa superior à dívida.",
+   "**Risco:** a compra da Zscaler, paga em ações, dilui os acionistas e é difícil de integrar.",
+   "**Risco:** o pagamento em ações aos trabalhadores consome parte do lucro; o lucro contabilístico é quase nulo."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "55/100",
+    {
+     "c": "Rentabilidade 38, crescimento 88, balanço 50, consistência 47",
+     "k": "a"
+    }
+   ],
+   [
+    "Crescimento da receita",
+    "+34,9% ao ano em 4 anos; +28% no trimestre",
+    {
+     "c": "Muito forte",
+     "k": "g"
+    }
+   ],
+   [
+    "ROIC (ganho sobre o dinheiro investido) · margem líquida",
+    "−0,6% · 2,0%",
+    {
+     "c": "Rentabilidade fraca",
+     "k": "r"
+    }
+   ],
+   [
+    "Margem bruta",
+    "75,5%",
+    {
+     "c": "Alta (pares: 71,9%)",
+     "k": "g"
+    }
+   ],
+   [
+    "FCF/Lucro (caixa gerado vs lucro)",
+    "1.516%",
+    {
+     "c": "Distorcido: o lucro é quase zero",
+     "k": "a"
+    }
+   ],
+   [
+    "P/E esperado (preço a dividir pelo lucro previsto)",
+    "192x",
+    {
+     "c": "Extremamente alto",
+     "k": "r"
+    }
+   ],
+   [
+    "P/S (preço a dividir pela receita)",
+    "44,0x",
+    {
+     "c": "Acima da própria história (23,8x) e dos pares (7,3x)",
+     "k": "r"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "0,7%",
+    {
+     "c": "Muito abaixo dos 4%",
+     "k": "r"
+    }
+   ],
+   [
+    "DCF (valor estimado pelo dinheiro futuro)",
+    "não vem no Raio-X",
+    {
+     "c": "A regra dos 50% não se aplica",
+     "k": "a"
+    }
+   ],
+   [
+    "Analistas",
+    "Comprar · alvo $262,85",
+    {
+     "c": "53 comprar, 13 manter, 2 vender; só +7,1%",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "55/100",
+    "Razoável (5 pontos acima do corte de 50)"
+   ],
+   [
+    "Preço",
+    "Muito cara, 7/100",
+    "Muito cara"
+   ]
+  ],
+  "semdif": "**Semelhanças e diferenças:** concordamos. A qualidade subiu de 46 para 55, por isso passa de Descartada a Vigiar. É o Vigiar mais fraco: a rentabilidade continua baixa e o lucro contabilístico vem sobretudo de juros.",
+  "entrada": "",
+  "val": [
+   [
+    "Cotação",
+    "$245,47 (−8,2% no dia)",
+    "Raio-X, 8 dez"
+   ],
+   [
+    "Alvo dos analistas",
+    "$262,85 (de $177 a $425)",
+    "Raio-X, 68 analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "52 semanas",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "Preço de entrada (referência)",
+    "≈$19,20 (provisório)",
+    "15 × $1,28; 92% abaixo da cotação"
+   ]
+  ],
+  "conclusao": [
+   "**Vigiar, mas no limite:** negócio de grande qualidade operacional a crescer depressa, com a ação muito cara. Qualidade só 5 pontos acima do corte.",
+   "**Preço de entrada de ≈$19,20:** é uma referência provisória e otimista, porque usa o lucro ajustado ($1,28) que exclui custos reais. Com o lucro contabilístico seria cerca de $1. Não serve de alvo de compra. Referência, não é recomendação de compra. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** receita ($1,58 mil M) e EPS ajustado ($0,34) conferem com o comunicado oficial de 23 nov.",
+    "**Notas do Raio-X:** desta vez não traz DCF. O P/E de 2.721x não tem leitura útil porque o lucro contabilístico é quase zero. Houve divisão de ações de 4 por 1 a 1 jul 2026."
+   ]
+  },
+  "fontes": [
+   [
+    "Raio-X da Ação (Clareza), CRWD",
+    "Qualidade, preço, analistas",
+    "8 dez 2026"
+   ],
+   [
+    "Comunicado da CrowdStrike, 3.º trim. FY2027 (8-K)",
+    "Receita, EPS, lucro, Zscaler",
+    "23 nov 2026"
+   ],
+   [
+    "Comunicado da CrowdStrike, 4.º trim. FY2026 (8-K)",
+    "Histórico de lucro contabilístico",
+    "3 mar 2026"
+   ]
+  ]
+ },
+ {
+  "ticker": "IONQ",
+  "resultados": [
+   "3.º trimestre de 2026 (reportado a 5 nov): receita de **$173,8 M** (+336%) contra $141,5 M esperados. EPS ajustado de **−$0,29** contra −$0,35.",
+   "O lucro contabilístico foi de **$564 M**, mas vem de um ganho que não é caixa: a reavaliação de warrants (opções sobre ações da empresa). O prejuízo operacional foi de **$433 M** e o EBITDA ajustado de **−$133,6 M**. Nos nove meses há prejuízo de $498 M."
+  ],
+  "negocio": "Constrói computadores quânticos (máquinas que usam física quântica para certos cálculos) e vende acesso a eles na nuvem. A tecnologia ainda é experimental e a receita cresce muito, mas a partir de uma base pequena e com muitas aquisições.",
+  "moat": [
+   "**Bom:** líder entre as empresas cotadas de computação quântica e receita a crescer depressa.",
+   "**Bom:** muito dinheiro em caixa e sem dívida líquida.",
+   "**Risco:** a tecnologia pode demorar anos a dar lucro; a concorrência (Google, IBM) é enorme.",
+   "**Risco:** os resultados contabilísticos são muito distorcidos por ganhos e perdas que não são caixa."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "51/100",
+    {
+     "c": "Rentabilidade 47, crescimento 95, balanço 48, consistência 5",
+     "k": "a"
+    }
+   ],
+   [
+    "Crescimento da receita",
+    "+180,5% ao ano em 4 anos; +336% no trimestre",
+    {
+     "c": "Muito forte",
+     "k": "g"
+    }
+   ],
+   [
+    "ROIC (ganho sobre o dinheiro investido)",
+    "−17,1%",
+    {
+     "c": "Negativo",
+     "k": "r"
+    }
+   ],
+   [
+    "Margem líquida",
+    "53,9%",
+    {
+     "c": "Falsa: vem de ganho em warrants, sem caixa",
+     "k": "r"
+    }
+   ],
+   [
+    "Margem bruta",
+    "28,5%",
+    {
+     "c": "Baixa (pares: 52,6%)",
+     "k": "r"
+    }
+   ],
+   [
+    "EV/EBITDA (valor da empresa a dividir pelo lucro operacional)",
+    "3,9x",
+    {
+     "c": "Não faz sentido: o EBITDA real é negativo",
+     "k": "r"
+    }
+   ],
+   [
+    "P/S (preço a dividir pela receita)",
+    "35,5x",
+    {
+     "c": "Muito acima dos pares (7,3x)",
+     "k": "r"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "−5,1%",
+    {
+     "c": "Negativo",
+     "k": "r"
+    }
+   ],
+   [
+    "DCF",
+    "não calculável",
+    {
+     "c": "Sem fluxo de caixa livre positivo",
+     "k": "a"
+    }
+   ],
+   [
+    "Analistas",
+    "Comprar · alvo $62,86",
+    {
+     "c": "10 comprar, 4 manter; +101% (dispersão: $43 a $80)",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "51/100 (Razoável)",
+    "Fraca (substituição manual)"
+   ],
+   [
+    "Preço",
+    "Barato, 69/100",
+    "Cara"
+   ]
+  ],
+  "semdif": "**Semelhanças e diferenças:** divergimos nos dois eixos. O Clareza assenta num EV/EBITDA de 3,9x e na etiqueta «Muito rentável», que vêm do ganho em warrants. Sem esse ganho há prejuízo operacional de $433 M. Pelo P/S de 35,5x é cara.",
+  "entrada": "**Sem preço de entrada:** o lucro contabilístico vem de um ganho que não é caixa e o resultado operacional é negativo. Não há lucros consistentes nos últimos 4 trimestres.",
+  "val": [
+   [
+    "Cotação",
+    "$31,21 (+0,7% no dia)",
+    "Raio-X, 8 dez"
+   ],
+   [
+    "Alvo dos analistas",
+    "$62,86 (de $43 a $80)",
+    "Raio-X, 14 analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "52 semanas",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "Preço vs 1 ano",
+    "−43%",
+    "Raio-X"
+   ]
+  ],
+  "conclusao": [
+   "**Descartada (Evitar):** negócio muito promissor em teoria, mas com prejuízo operacional grande, ganhos contabilísticos que enganam e uma ação cara pelo P/S. Passa de Armadilha de Valor a Descartada.",
+   "Rever quando houver lucro operacional real. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** receita ($173,8 M) e EPS ajustado (−$0,29) conferem com o comunicado oficial de 5 nov.",
+    "**Distorções do Raio-X (originais mantidos):** margem líquida de +53,9%, «Muito rentável», EV/EBITDA de 3,9x e «Valuation atrativo» assentam no ganho de warrants."
+   ]
+  },
+  "fontes": [
+   [
+    "Raio-X da Ação (Clareza), IONQ",
+    "Qualidade, preço, analistas",
+    "8 dez 2026"
+   ],
+   [
+    "Comunicado da IonQ, 3.º trim. 2026 (8-K)",
+    "Receita, EPS, lucro, EBITDA",
+    "5 nov 2026"
+   ]
+  ]
+ },
+ {
+  "ticker": "RGTI",
+  "resultados": [
+   "3.º trimestre de 2026 (reportado a 10 nov): receita de apenas **$1,4 M** contra $3,5 M esperados (−60% face ao ano anterior). EPS ajustado de **−$0,06**.",
+   "Prejuízo operacional de **$33,2 M**. A empresa tem **$497,1 M** em caixa e não tem dívida."
+  ],
+  "negocio": "Constrói computadores quânticos supercondutores e vende acesso a eles na nuvem. A receita é muito pequena e irregular; a empresa vive do dinheiro que levantou dos investidores.",
+  "moat": [
+   "**Bom:** caixa de $497 M e sem dívida: dá vários anos de fôlego.",
+   "**Risco:** receita minúscula e a cair; margem bruta de 0,7%.",
+   "**Risco:** tecnologia ainda experimental e concorrentes muito maiores."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "22/100",
+    {
+     "c": "Rentabilidade 10, crescimento 12, balanço 60, consistência 5",
+     "k": "r"
+    }
+   ],
+   [
+    "Crescimento da receita",
+    "−3,6% ao ano em 4 anos; −34% em 2025",
+    {
+     "c": "Negativo",
+     "k": "r"
+    }
+   ],
+   [
+    "ROIC (ganho sobre o dinheiro investido) · margem líquida",
+    "−20,0% · −318,6%",
+    {
+     "c": "Prejuízo grande",
+     "k": "r"
+    }
+   ],
+   [
+    "Margem bruta",
+    "0,7%",
+    {
+     "c": "Muito baixa (pares: 28,5%)",
+     "k": "r"
+    }
+   ],
+   [
+    "Dinheiro vs dívida",
+    "$497 M vs sem dívida",
+    {
+     "c": "Balanço sólido",
+     "k": "g"
+    }
+   ],
+   [
+    "P/S (preço a dividir pela receita)",
+    "291x",
+    {
+     "c": "Muito acima da própria história (50x) e dos pares (7,3x)",
+     "k": "r"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "−3,0%",
+    {
+     "c": "Negativo",
+     "k": "r"
+    }
+   ],
+   [
+    "DCF",
+    "não calculável",
+    {
+     "c": "Sem fluxo de caixa livre positivo",
+     "k": "a"
+    }
+   ],
+   [
+    "Analistas",
+    "Comprar · alvo $14,67",
+    {
+     "c": "7 comprar, 2 manter; +34,8%",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "22/100",
+    "Fraca"
+   ],
+   [
+    "Preço",
+    "Muito cara, 6/100",
+    "Muito cara"
+   ]
+  ],
+  "semdif": "**Semelhanças e diferenças:** concordamos em tudo. Qualidade fraca e preço extremo (P/S de 291x). O balanço é a única força.",
+  "entrada": "**Sem preço de entrada:** prejuízo contabilístico em todos os trimestres. Não há lucros para a fórmula.",
+  "val": [
+   [
+    "Cotação",
+    "$10,88 (+1,9% no dia)",
+    "Raio-X, 8 dez"
+   ],
+   [
+    "Alvo dos analistas",
+    "$14,67 (de $12 a $17)",
+    "Raio-X, 9 analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "52 semanas",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "Preço vs 1 ano",
+    "−63,8%",
+    "Raio-X"
+   ]
+  ],
+  "conclusao": [
+   "**Descartada (Evitar):** sem lucro, com receita a cair e uma das ações mais caras do Raio-X (top 1% mais cara). O caixa dá tempo, mas não muda a qualidade.",
+   "Rever só com receita a crescer de forma sólida. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** receita ($1,4 M) e EPS (−$0,06 ajustado) conferem com o comunicado oficial de 10 nov.",
+    "**Erro do Raio-X (original mantido):** a segmentação de receita mostra «$146000», que não bate com os $1,4 M do trimestre. Parece erro de unidade."
+   ]
+  },
+  "fontes": [
+   [
+    "Raio-X da Ação (Clareza), RGTI",
+    "Qualidade, preço, analistas",
+    "8 dez 2026"
+   ],
+   [
+    "Comunicado da Rigetti, 3.º trim. 2026 (8-K)",
+    "Receita, EPS, prejuízo, caixa",
+    "10 nov 2026"
+   ]
+  ]
+ }
+]
