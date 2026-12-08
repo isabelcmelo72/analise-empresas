@@ -1,0 +1,179 @@
+[
+ {
+  "ticker": "RBRK",
+  "resultados": [
+   "3.º trimestre fiscal de 2027 (terminado a 31 out, reportado a 30 nov): receita de **$461,5 M** (+32%) contra $430,4 M esperados. EPS ajustado (lucro por ação sem alguns custos) de **$0,27** contra $0,08. Pelas regras contabilísticas oficiais houve **prejuízo de $0,23 por ação** (−$48,7 M).",
+   "A empresa subiu as previsões do ano: receita de $1.732–1.734 M e EPS ajustado de $0,70–0,72. Para o 4.º trimestre prevê receita de $456–458 M, quase igual à deste, e EPS ajustado de só $0,07–0,09."
+  ],
+  "negocio": "Vende software a empresas para guardar cópias dos dados e recuperá-los depois de um ataque informático, como um pedido de resgate. 95% da receita são subscrições. Está em bolsa desde 2024.",
+  "moat": [
+   "**Bom:** a Gartner (consultora de tecnologia) colocou-a entre os líderes deste mercado em 2026.",
+   "**Bom:** receita de subscrições, que se repete, e margem bruta de 79,6%.",
+   "**Risco:** concorrentes fortes e muito próximos (Veeam, Cohesity, Commvault).",
+   "**Risco:** ainda não provou que dá lucro contabilístico."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "49/100",
+    {
+     "c": "Rentabilidade 35, crescimento 91, balanço 33, consistência 38",
+     "k": "r"
+    }
+   ],
+   [
+    "Crescimento da receita",
+    "+27% ao ano em 4 anos; +32% no trimestre",
+    {
+     "c": "Muito forte",
+     "k": "g"
+    }
+   ],
+   [
+    "ROIC (ganho sobre o dinheiro investido) · margem líquida",
+    "−18,4% · −14,5%",
+    {
+     "c": "Prejuízo",
+     "k": "r"
+    }
+   ],
+   [
+    "Margem bruta",
+    "79,6%",
+    {
+     "c": "Alta (pares: 76,9%)",
+     "k": "g"
+    }
+   ],
+   [
+    "Dinheiro vs dívida",
+    "$1,78 mil M vs $1,13 mil M",
+    {
+     "c": "Há mais dinheiro e investimentos do que dívida",
+     "k": "g"
+    }
+   ],
+   [
+    "Pagamento em ações",
+    "$106,7 M no trimestre",
+    {
+     "c": "Mais do que o dinheiro que sobrou ($96,3 M); dilui os acionistas",
+     "k": "r"
+    }
+   ],
+   [
+    "P/E esperado (preço a dividir pelo lucro previsto)",
+    "154,8x",
+    {
+     "c": "Extremamente alto; sem PEG",
+     "k": "r"
+    }
+   ],
+   [
+    "P/S (preço a dividir pela receita)",
+    "14,0x",
+    {
+     "c": "Acima da própria história (11,8x) e dos pares (7,3x)",
+     "k": "r"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "1,4%",
+    {
+     "c": "Muito abaixo dos 4%",
+     "k": "r"
+    }
+   ],
+   [
+    "DCF (valor estimado pelo dinheiro futuro)",
+    "$75,13",
+    {
+     "c": "Conta (0,62x o alvo); 32% abaixo do preço",
+     "k": "r"
+    }
+   ],
+   [
+    "Analistas",
+    "Comprar · alvo $121,29",
+    {
+     "c": "22 comprar, 1 manter; só +9,8%",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "49/100",
+    "Fraca (a 1 ponto de Razoável)"
+   ],
+   [
+    "Preço",
+    "Muito cara, 19/100",
+    "Muito cara"
+   ]
+  ],
+  "semdif": "**Semelhanças e diferenças:** concordamos. Com 50 pontos de qualidade passava para Vigiar, mas não fazemos exceção manual enquanto houver prejuízo.",
+  "entrada": "**Sem preço de entrada:** não há lucros contabilísticos. A fórmula usa lucro e aqui só existe lucro ajustado, que deixa de fora o pagamento em ações.",
+  "val": [
+   [
+    "Cotação",
+    "$110,47 (−9,9% no dia)",
+    "Fecho de 7 dez; Raio-X"
+   ],
+   [
+    "Alvo dos analistas",
+    "$121,29 (de $100 a $155)",
+    "Raio-X, 23 analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "52 semanas",
+    "mínimo $42,25 · máximo $139,92",
+    "Pesquisa web: página de investidores da Rubrik"
+   ],
+   [
+    "Preço vs máximo de 52 semanas",
+    "−21%",
+    "Cálculo nosso"
+   ]
+  ],
+  "conclusao": [
+   "**Descartada (Evitar):** negócio a crescer muito, num mercado com procura, mas com prejuízo e uma ação muito cara.",
+   "Rever quando houver lucro contabilístico de forma consistente ou se a nota de qualidade passar os 50. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** receita ($461,5 M) e EPS ajustado ($0,27) conferem com o comunicado oficial de 30 nov.",
+    "**Distorções do Raio-X (originais mantidos):** ROE de 47,7% positivo apesar do prejuízo, porque o capital próprio é negativo (−$506,6 M); P/B de −45,3x sem leitura; retornos a 3 e 5 anos iguais (+198,6%) porque a ação só está em bolsa desde 2024."
+   ]
+  },
+  "fontes": [
+   [
+    "Raio-X da Ação (Clareza), RBRK",
+    "Qualidade, preço, DCF, analistas",
+    "8 dez 2026"
+   ],
+   [
+    "Comunicado da Rubrik, 3.º trim. FY2027",
+    "Receita, EPS, previsões, balanço",
+    "30 nov 2026"
+   ],
+   [
+    "Página de investidores da Rubrik",
+    "52 semanas",
+    "8 dez 2026"
+   ],
+   [
+    "Comunicado da Rubrik e Blocks & Files",
+    "Quadrante da Gartner 2026",
+    "jun–jul 2026"
+   ]
+  ]
+ }
+]
