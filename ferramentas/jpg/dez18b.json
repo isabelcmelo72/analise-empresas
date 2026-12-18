@@ -1,0 +1,407 @@
+[
+ {
+  "ticker": "CB",
+  "resultados": [
+   "3.º trimestre de 2026 (reportado a 20 out): lucro operacional (sem itens únicos) de **$7,66 por ação** (+0,8%), acima dos ≈$6,5 esperados. Lucro líquido de **$7,30 por ação**. Prémios emitidos de **$15,14 mil M** (+1,9%).",
+   "O **combined ratio** (custos e indemnizações a dividir pelos prémios; abaixo de 100% há lucro de seguros) subiu de 81,8% para **84,1%**, por mais catástrofes e pior resultado nos seguros de empresas da América do Norte."
+  ],
+  "negocio": "Seguradora suíça, das maiores do mundo em seguros de empresas e de bens (casas, carros, riscos industriais), com seguros de vida internacionais. Ganha com a diferença entre prémios e indemnizações e com o rendimento do dinheiro dos clientes até ser preciso.",
+  "moat": [
+   "**Bom:** escala e disciplina na avaliação de riscos; combined ratio muito abaixo de 100% há vários anos.",
+   "**Bom:** balanço forte e rendimento sobre o dinheiro dos clientes (o 'float').",
+   "**Risco:** catástrofes naturais (furacões, incêndios) podem estragar um trimestre.",
+   "**Risco:** os preços dos seguros de empresas estão a abrandar."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "68/100",
+    {
+     "c": "Boa",
+     "k": "a"
+    }
+   ],
+   [
+    "Combined ratio",
+    "84,1% (era 81,8%)",
+    {
+     "c": "Ainda muito bom, mas a piorar",
+     "k": "a"
+    }
+   ],
+   [
+    "P/L esperado (preço a dividir pelo lucro previsto)",
+    "13,0x",
+    {
+     "c": "Razoável para uma seguradora",
+     "k": "a"
+    }
+   ],
+   [
+    "PEG (P/L a dividir pelo crescimento)",
+    "1,75",
+    {
+     "c": "Neutro",
+     "k": "a"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "12,3%",
+    {
+     "c": "Enganador: o dinheiro dos clientes passa pela empresa",
+     "k": "a"
+    }
+   ],
+   [
+    "DCF (valor estimado pelo dinheiro futuro)",
+    "não existe no Raio-X",
+    {
+     "c": "Sem leitura",
+     "k": "a"
+    }
+   ],
+   [
+    "Analistas",
+    "Neutro · alvo $364,87",
+    {
+     "c": "23 comprar, 19 manter, 2 vender; −3,7% face à cotação",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "68/100 (Boa)",
+    "Boa"
+   ],
+   [
+    "Preço",
+    "Neutra, 41/100",
+    "Neutra"
+   ]
+  ],
+  "semdif": "**Semelhanças e diferenças:** concordamos. Neutra conta como preço alto, por isso Vigiar. Só uma verificação diz «barata» e é a menos fiável nas seguradoras.",
+  "entrada": "",
+  "val": [
+   [
+    "Cotação",
+    "$378,93",
+    "Fecho de 9 dez; Raio-X"
+   ],
+   [
+    "Alvo dos analistas",
+    "$364,87",
+    "Raio-X, 44 analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "52 semanas",
+    "não confirmado",
+    "—"
+   ]
+  ],
+  "conclusao": [
+   "**Vigiar:** boa seguradora, a um preço no meio. Não há margem de segurança.",
+   "**Preço de entrada ≈$586, provisório:** 20 × ≈$29,3 de lucro esperado. Fica ≈55% acima da cotação, porque 20x é um múltiplo generoso para uma seguradora. Serve de referência, não como ponto de compra. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** lucro operacional ($7,66) e prémios ($15,14 mil M) conferem com o comunicado oficial de 20 out.",
+    "**Discrepâncias do Raio-X (originais mantidos):** segmentação «Life 100%, $8,0 mil M» está errada (a Chubb é sobretudo não-vida); a «receita $15,1 mil M» são prémios (a receita total foi $16,2 mil M); EPS do 1.º trimestre $6,82 contra $7,02 pela nossa conta."
+   ]
+  },
+  "fontes": [
+   [
+    "Raio-X da Ação (Clareza), CB",
+    "Qualidade, preço, analistas",
+    "9 dez 2026"
+   ],
+   [
+    "Comunicado da Chubb (8-K), 3.º trim. 2026",
+    "Lucro, prémios, combined ratio",
+    "20 out 2026"
+   ]
+  ]
+ },
+ {
+  "ticker": "AI",
+  "resultados": [
+   "1.º semestre de 2026 (reportado a 28 jul): receita de **€13.828 M**; lucro líquido de **€1.823 M** (+1,2%); lucro por ação de **€2,86** (+1,1%). O lucro recorrente subiu 4,4% e a margem operacional foi de 20,9% (+1,0 ponto).",
+   "A empresa espera lucro recorrente a crescer em 2026, a câmbios constantes. Em junho distribuiu 1 ação gratuita por cada 10 (os valores por ação antigos têm de ser ajustados)."
+  ],
+  "negocio": "Empresa francesa que produz e distribui gases industriais (oxigénio, azoto, hidrogénio) para hospitais, siderurgia, química e fábricas de eletrónica, com contratos longos e preços indexados. Muito popular entre pequenos acionistas em França.",
+  "moat": [
+   "**Bom:** contratos de 15 a 20 anos e fábricas de gás junto ao cliente; é difícil trocar de fornecedor.",
+   "**Bom:** crescimento estável e dividendo que sobe há décadas.",
+   "**Risco:** crescimento lento: o lucro sobe à volta de 1% a 5% ao ano.",
+   "**Risco:** a ação já paga muito por essa estabilidade."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "59/100",
+    {
+     "c": "Razoável",
+     "k": "a"
+    }
+   ],
+   [
+    "Crescimento do lucro por ação",
+    "+1,1% no semestre",
+    {
+     "c": "Fraco para o preço que se paga",
+     "k": "r"
+    }
+   ],
+   [
+    "P/L esperado (preço a dividir pelo lucro previsto)",
+    "30,1x",
+    {
+     "c": "Muito alto",
+     "k": "r"
+    }
+   ],
+   [
+    "PEG (P/L a dividir pelo crescimento)",
+    "4,17",
+    {
+     "c": "Muito acima de 1",
+     "k": "r"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "1,2%",
+    {
+     "c": "Muito abaixo dos 4%",
+     "k": "r"
+    }
+   ],
+   [
+    "DCF (valor estimado pelo dinheiro futuro)",
+    "€160,65",
+    {
+     "c": "Conta (0,82x o alvo); 17% abaixo do preço",
+     "k": "r"
+    }
+   ],
+   [
+    "Analistas",
+    "Neutro · alvo ≈€196",
+    {
+     "c": "Pesquisa web; a cotação já lá chegou",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "59/100 (Razoável)",
+    "Razoável"
+   ],
+   [
+    "Preço",
+    "Muito cara, 17/100",
+    "Muito cara"
+   ]
+  ],
+  "semdif": "**Semelhanças e diferenças:** concordamos. As 5 verificações dão «cara». Qualidade razoável e preço alto dão Vigiar, só como referência.",
+  "entrada": "",
+  "val": [
+   [
+    "Cotação",
+    "€193,86",
+    "Fecho de 9 dez; Raio-X"
+   ],
+   [
+    "Alvo dos analistas",
+    "≈€196 (Deutsche Bank €212, Kepler €223)",
+    "Pesquisa web, 20 analistas; o Raio-X não tem analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "52 semanas",
+    "não confirmado",
+    "—"
+   ]
+  ],
+  "conclusao": [
+   "**Vigiar (Razoável):** empresa sólida e estável, mas a ação está muito cara para o crescimento que dá.",
+   "**Preço de referência ≈€96, provisório:** 15 × ≈€6,39 de lucro esperado de 2026 (as fontes dão €6,2 a €6,4). Fica ≈51% abaixo da cotação. Não é recomendação de compra. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** lucro por ação (€2,86) e lucro líquido (€1.823 M) conferem com o comunicado oficial de 28 jul.",
+    "**Discrepâncias do Raio-X (originais mantidos):** EPS «−15,4%» contra +1,1% no comunicado (mistura de valores antes e depois das ações gratuitas); receita €13,7 mil M contra €13.828 M."
+   ]
+  },
+  "fontes": [
+   [
+    "Raio-X da Ação (Clareza), AI.PA",
+    "Qualidade, preço, DCF",
+    "9 dez 2026"
+   ],
+   [
+    "Comunicado da Air Liquide, 1.º semestre 2026",
+    "Receita, lucro, EPS",
+    "28 jul 2026"
+   ],
+   [
+    "S&P Global (via StockAnalysis) e Investing.com",
+    "Consenso de lucro e alvo",
+    "dez 2026"
+   ]
+  ]
+ },
+ {
+  "ticker": "NOVO",
+  "resultados": [
+   "3.º trimestre de 2026 (reportado a 4 nov): vendas de **DKK 79.195 M** (+4% a câmbios constantes). Lucro operacional ajustado de **DKK 31,7 mil M** (+27%); o reportado foi **DKK 23,0 mil M** (−9%), por imparidades de DKK 8,7 mil M.",
+   "Previsão de 2026 de vendas **−2% a +2%** e fluxo de caixa livre de DKK 60–70 mil M."
+  ],
+  "negocio": "Empresa dinamarquesa de medicamentos para diabetes e obesidade. Faz a Ozempic e a Wegovy (injeções) e a Wegovy em comprimido. Cerca de 75% das vendas vêm da semaglutida, cujas patentes caem nos próximos anos.",
+  "moat": [
+   "**Bom:** líder mundial nos medicamentos de obesidade, com procura enorme.",
+   "**Bom:** margens altas e muita capacidade de produção.",
+   "**Risco:** queda das patentes da semaglutida e concorrência da Eli Lilly.",
+   "**Risco:** a empresa já cortou previsões; o crescimento de 22% do passado acabou."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "71/100",
+    {
+     "c": "Boa",
+     "k": "g"
+    }
+   ],
+   [
+    "Crescimento das vendas",
+    "+4% no trimestre; 2026 entre −2% e +2%",
+    {
+     "c": "Abrandou muito",
+     "k": "a"
+    }
+   ],
+   [
+    "P/L esperado (preço a dividir pelo lucro previsto)",
+    "11x",
+    {
+     "c": "Parece baixo, mas usa lucro com itens únicos",
+     "k": "a"
+    }
+   ],
+   [
+    "PEG (P/L a dividir pelo crescimento)",
+    "0,5",
+    {
+     "c": "Assenta em crescimento passado",
+     "k": "a"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "5,9%",
+    {
+     "c": "Acima dos 4%",
+     "k": "g"
+    }
+   ],
+   [
+    "DCF (valor estimado pelo dinheiro futuro)",
+    "kr515,32",
+    {
+     "c": "Conta (1,7x o alvo), mas assume 7,3% de crescimento",
+     "k": "a"
+    }
+   ],
+   [
+    "Analistas",
+    "Neutro · alvo mediano ≈kr310",
+    {
+     "c": "+10%; Deutsche Bank e Morgan Stanley em venda",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "71/100 (Boa)",
+    "Boa"
+   ],
+   [
+    "Preço",
+    "Muito barata, 92/100",
+    "Neutra (substituição manual)"
+   ]
+  ],
+  "semdif": "**Semelhanças e diferenças:** as regras davam Zona Buffett, mas subimos o preço para Neutra: o P/L baixo e o PEG de 0,5 assentam em lucros únicos e em crescimento passado; a Morningstar dá valor justo de kr275, a cotação. Por isso Vigiar. Aprovado a 18 dez.",
+  "entrada": "",
+  "val": [
+   [
+    "Cotação",
+    "kr281,80",
+    "Fecho de 9 dez; Raio-X"
+   ],
+   [
+    "Alvo dos analistas",
+    "≈kr310 (mediano)",
+    "Pesquisa web; Raio-X: 18 comprar, 4 manter, 3 vender"
+   ],
+   [
+    "Valor justo Morningstar",
+    "DKK 275",
+    "Pesquisa web"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "52 semanas",
+    "não confirmado",
+    "—"
+   ]
+  ],
+  "conclusao": [
+   "**Vigiar (substituição manual):** boa empresa, aparentemente barata, mas com o lucro a estagnar e a dependência de um só medicamento. Rever depois da decisão da FDA sobre o CagriSema e do relatório de 3 fev 2027.",
+   "**Preço de entrada ≈kr458, provisório:** 20 × ≈kr22,9 de lucro ajustado esperado de 2026. Fica ≈62% acima da cotação e o lucro de 2027 deve ser mais baixo: não serve como ponto de compra. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** vendas (DKK 79.195 M) e lucro operacional (reportado DKK 23.011 M; ajustado 31.720 M) conferem com o comunicado oficial de 4 nov.",
+    "**Discrepâncias do Raio-X (originais mantidos):** receita kr80,2 mil M contra DKK 79,2 mil M; o EPS de kr5,79 é o ajustado (reportado ≈kr3,7, conta nossa); cobertura de juros de −63x parece erro (não confirmado); P/L de 11x parece usar o lucro reportado com uma reversão única nos EUA (inferência nossa)."
+   ]
+  },
+  "fontes": [
+   [
+    "Raio-X da Ação (Clareza), NOVO-B.CO",
+    "Qualidade, preço, DCF, analistas",
+    "9 dez 2026"
+   ],
+   [
+    "Comunicado da Novo Nordisk, 3.º trim. 2026",
+    "Vendas, lucro operacional, previsões",
+    "4 nov 2026"
+   ],
+   [
+    "Morningstar, Deutsche Bank, Morgan Stanley (via imprensa financeira)",
+    "Valor justo e recomendações",
+    "out–nov 2026"
+   ]
+  ]
+ }
+]
