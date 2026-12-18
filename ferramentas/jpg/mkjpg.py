@@ -48,7 +48,7 @@ def make(e,outdir='out'):
     d=dict(ticker=t,nome=('' if c['nome']==t else html.escape(c['nome'])),setor=html.escape(c['setor']),origem=html.escape(c.get('origem') or ''),chips=[html.escape(x) for x in chips],
       seal_colors=(col,bg),selo=lab,kpi=kpi,entrada=ent,semmotivo=html.escape((sem[0].upper()+sem[1:]) if sem else ''),secoes=secs,
       aviso=md(e['banner']) if e.get('banner') else None,
-      rodape=('Fonte: pesquisa web (sem Raio-X) · ' if e.get('banner') else 'Fonte: Raio-X (Clareza) + verificação externa · ')+html.escape(c['data'])+' · Isto não é aconselhamento financeiro.')
+      rodape=('Fonte: pesquisa web (sem Raio-X) · ' if e.get('banner') else 'Fonte: Raio-X (Clareza) + verificação externa · ')+html.escape(c['data'])+(' · Relatório analisado: '+D.get('RELATORIO',{}).get(t) if D.get('RELATORIO',{}).get(t) else '')+' · Isto não é aconselhamento financeiro.')
     os.makedirs(outdir,exist_ok=True)
     render(d,f'{outdir}/{t}')
     print(t,'ok')

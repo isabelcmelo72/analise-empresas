@@ -1,0 +1,337 @@
+[
+ {
+  "ticker": "AVGO",
+  "resultados": [
+   "4.º trimestre fiscal de 2026 (reportado a 9 dez): receita de **$35,4 mil M** (+97%) contra $34,9 mil M esperados. EPS ajustado de **$3,91** contra $3,83. Pelas regras contabilísticas (GAAP) foi $3,22. Bateu as estimativas de EPS nos últimos 7 trimestres.",
+   "A empresa prevê receita de cerca de **$38,7 mil M** no 1.º trimestre de 2027 (+100%). Mesmo assim, a ação está 17% abaixo de há um ano: o mercado já esperava muito."
+  ],
+  "negocio": "Desenha chips para centros de dados, redes e inteligência artificial (75% da receita) e vende software para empresas (25%, onde está a VMware, comprada em 2023). É uma das maiores empresas de chips do mundo, liderada por Hock Tan, com fama de comprar bem e controlar custos.",
+  "moat": [
+   "**Bom:** margem líquida de 42,7% e ROIC de 26,4%: ganha muito por cada dólar investido.",
+   "**Bom:** receita a crescer 34% ao ano em 4 anos, dívida baixa (0,5x o EBITDA) e quase todo o lucro vira caixa.",
+   "**Risco:** a consistência é o ponto mais fraco (62/100; estabilidade da margem 56).",
+   "**Risco:** crescer 97% não se repete; o resultado depende muito da procura por chips para IA."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "85 / 100",
+    {
+     "c": "Excelente; top 1%",
+     "k": "g"
+    }
+   ],
+   [
+    "Crescimento da receita",
+    "+33,8% ao ano em 4 anos; +66,8% no ano fiscal",
+    {
+     "c": "Muito forte",
+     "k": "g"
+    }
+   ],
+   [
+    "ROIC (ganho sobre o dinheiro investido) · margem líquida",
+    "26,4% · 42,7%",
+    {
+     "c": "Muito rentável",
+     "k": "g"
+    }
+   ],
+   [
+    "Dívida / EBITDA (EBITDA = lucro antes de juros, impostos e amortizações)",
+    "0,5x",
+    {
+     "c": "Sólida",
+     "k": "g"
+    }
+   ],
+   [
+    "FCF/Lucro (caixa gerado vs lucro)",
+    "100%",
+    {
+     "c": "Todo o lucro vira caixa",
+     "k": "g"
+    }
+   ],
+   [
+    "P/E esperado (preço a dividir pelo lucro previsto) · PEG",
+    "16,4x · 0,90",
+    {
+     "c": "PEG abaixo de 1 é bom",
+     "k": "g"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "3,0%",
+    {
+     "c": "Abaixo dos 4% que pedimos",
+     "k": "a"
+    }
+   ],
+   [
+    "DCF (valor estimado pelo dinheiro futuro)",
+    "$335,21 (+6%)",
+    {
+     "c": "Conta: 0,65x o alvo dos analistas",
+     "k": "a"
+    }
+   ],
+   [
+    "Analistas",
+    "Comprar · alvo $515,30",
+    {
+     "c": "55 comprar, 6 manter, 0 vender; +62,9%",
+     "k": "g"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "85/100, Excelente",
+    "Excelente"
+   ],
+   [
+    "Preço",
+    "Neutro, 44/100",
+    "Neutra"
+   ]
+  ],
+  "semdif": "**Semelhanças:** os dois dizem que o negócio é excelente e que o preço está no meio. **Diferenças:** nenhuma. Neutra conta como preço alto, por isso Vigiar. Está perto da Zona Buffett: o FCF yield e o DCF seguram-na.",
+  "entrada": "",
+  "val": [
+   [
+    "Cotação",
+    "$316,37 (+1,39% no dia)",
+    "Raio-X, 11 dez"
+   ],
+   [
+    "Alvo médio dos analistas",
+    "$515,30 (de $350 a $600)",
+    "Raio-X, 61 analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "Máximo e mínimo de 52 semanas",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "Preço de entrada",
+    "$293 (fixo)",
+    "25 × $11,72; 7% abaixo da cotação"
+   ]
+  ],
+  "conclusao": [
+   "**Vigiar:** negócio excelente a crescer muito depressa, a um preço no meio. Não é caro, mas o caixa gerado (3,0%) ainda não chega aos 4% que pedimos.",
+   "**Preço de entrada $293, mantido por decisão de 10 dez.** Pela fórmula atual (25 × $19,31 de 2027) daria ≈$483. Não usamos este valor porque assume que o lucro sobe 66% e o consenso é de antes do relatório. É uma exceção só para a AVGO. Já conta nos ETFs do S&P 500 e do mundo. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** receita ($35,4 mil M) e EPS ajustado ($3,91) conferem com o comunicado oficial de 9 dez (8-K).",
+    "**Discrepância:** a segmentação do Raio-X (Semicondutores $20,8 mil M + Software $8,8 mil M) é a do trimestre anterior. No comunicado: $26,5 mil M e $8,9 mil M.",
+    "O Raio-X mostra o último dividendo em $0,65; a empresa declarou $0,72 por ação, a pagar a 31 dez."
+   ]
+  },
+  "fontes": [
+   [
+    "Clareza, Raio-X AVGO",
+    "Qualidade, valuation, analistas",
+    "10–11 dez 2026"
+   ],
+   [
+    "Comunicado T4 FY2026 (Broadcom, 8-K)",
+    "Receita, EPS, segmentos, previsão",
+    "9 dez 2026"
+   ],
+   [
+    "TIKR · 24/7 Wall St",
+    "Consenso de EPS de 2027 ($19,31)",
+    "nov–dez 2026"
+   ]
+  ]
+ },
+ {
+  "ticker": "COST",
+  "resultados": [
+   "1.º trimestre fiscal de 2027 (12 semanas até 22 nov, reportado a 10 dez): receita de **$75,77 mil M** (+12,6%) contra $74,9 mil M previstos. EPS de **$5,66** contra $4,50, mas inclui ganhos únicos: sem eles fica ≈**$4,93**, contra ≈$4,95 esperados.",
+   "Vendas comparáveis (sem gasolina nem câmbio): **+7,7%** (EUA +8,3%, Canadá +4,8%, outros países +7,3%). Quotas de sócio: $1,41 mil M (+6%).",
+   "Pagou um dividendo especial de **$30 por ação** (≈$13,3 mil M) a 4 dez e autorizou recompras até $4 mil M."
+  ],
+  "negocio": "Cadeia de armazéns onde só entram sócios, que pagam uma quota anual. Vende produtos de grande consumo a preços muito baixos e ganha sobretudo com as quotas. É uma das retalhistas mais admiradas dos EUA, com clientes muito fiéis.",
+  "moat": [
+   "**Bom:** o modelo de sócios: preços baixos atraem clientes, o volume dá poder de compra e as quotas dão lucro previsível.",
+   "**Bom:** ROIC de 26,3%, quase todo o lucro vira caixa (97%) e a dívida líquida é nula.",
+   "**Risco:** margem líquida de só 3,1%: pouca folga para erros.",
+   "**Risco:** o preço da ação já assume muito crescimento."
+  ],
+  "ind": [
+   [
+    "Qualidade (Clareza)",
+    "66 / 100",
+    {
+     "c": "Boa; top 28%. Nós: Excelente",
+     "k": "a"
+    }
+   ],
+   [
+    "Crescimento da receita",
+    "+7,5% ao ano em 4 anos; +10,1% no ano fiscal",
+    {
+     "c": "Bom",
+     "k": "g"
+    }
+   ],
+   [
+    "ROIC (ganho sobre o dinheiro investido)",
+    "26,3%",
+    {
+     "c": "Bom (custo do capital: 8,6%)",
+     "k": "g"
+    }
+   ],
+   [
+    "Margem bruta · margem líquida",
+    "9,7% · 3,1%",
+    {
+     "c": "Baixas por desenho: ganha com as quotas",
+     "k": "a"
+    }
+   ],
+   [
+    "FCF/Lucro (caixa gerado vs lucro)",
+    "97%",
+    {
+     "c": "Quase todo o lucro vira caixa",
+     "k": "g"
+    }
+   ],
+   [
+    "Dívida / EBITDA",
+    "−1,0x",
+    {
+     "c": "Sem dívida líquida (antes do dividendo especial)",
+     "k": "g"
+    }
+   ],
+   [
+    "P/E esperado (preço a dividir pelo lucro previsto)",
+    "46,8x",
+    {
+     "c": "Muito alto; PEG de 5,4",
+     "k": "r"
+    }
+   ],
+   [
+    "Rendimento do fluxo de caixa livre",
+    "2,0%",
+    {
+     "c": "Muito abaixo dos 4% que pedimos",
+     "k": "r"
+    }
+   ],
+   [
+    "DCF (valor estimado pelo dinheiro futuro)",
+    "$575,20 (−46%)",
+    {
+     "c": "Conta por pouco: 0,52x o alvo",
+     "k": "r"
+    }
+   ],
+   [
+    "Dividendo normal",
+    "$5,88 por ano (≈0,55%)",
+    {
+     "c": "O 3,3% do Raio-X inclui o especial",
+     "k": "a"
+    }
+   ],
+   [
+    "Analistas",
+    "Comprar · alvo $1.108,90",
+    {
+     "c": "39 comprar, 19 manter, 1 vender; só +4,0%",
+     "k": "a"
+    }
+   ]
+  ],
+  "cmp": [
+   [
+    "Qualidade",
+    "Boa (66), top 28%",
+    "Excelente"
+   ],
+   [
+    "Preço",
+    "Muito cara (14/100)",
+    "Muito cara"
+   ]
+  ],
+  "semdif": "**Semelhanças:** os dois dizem que o preço é muito alto. **Diferenças:** a qualidade. O Clareza penaliza as margens baixas; nós subimos para Excelente, porque é o modelo da empresa e o ROIC é 26,3%. Descemos o preço de Cara para Muito cara: falham as cinco verificações.",
+  "entrada": "",
+  "val": [
+   [
+    "Cotação",
+    "$1.066,32 (−1,38% no dia)",
+    "Raio-X, 11 dez"
+   ],
+   [
+    "Alvo médio dos analistas",
+    "$1.108,90 (de $1.000 a $1.275)",
+    "Raio-X, 59 analistas"
+   ],
+   [
+    "Máximo histórico",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "Máximo e mínimo de 52 semanas",
+    "não confirmado",
+    "—"
+   ],
+   [
+    "Preço de entrada (provisório)",
+    "≈$568",
+    "25 × $22,71; 47% abaixo da cotação"
+   ]
+  ],
+  "conclusao": [
+   "**Vigiar:** excelente negócio, mas a ação está muito cara: 47x o lucro esperado, 2,0% de FCF yield e só 4% até ao alvo dos analistas.",
+   "**Preço de entrada ≈$568 (provisório):** 25 × $22,71, o consenso de antes do relatório. Com qualidade Boa seria ≈$454. Já conta nos ETFs do S&P 500 e do mundo. Não é aconselhamento financeiro."
+  ],
+  "verif": {
+   "lines": [
+    "**Verificação (secção 7):** receita ($75,77 mil M) e EPS ($5,66) conferem com o comunicado oficial de 10 dez (8-K).",
+    "**Discrepâncias:** a segmentação do Raio-X (≈$95,8 mil M) é a do 4.º trimestre fiscal de 2026. O P/E de 65,5x não se reproduz (≈49x com o lucro dos últimos 12 meses). O yield de 3,3% inclui o dividendo especial."
+   ]
+  },
+  "fontes": [
+   [
+    "Clareza, Raio-X COST",
+    "Qualidade, valuation, analistas",
+    "11 dez 2026"
+   ],
+   [
+    "Comunicado T1 FY2027 (Costco, 8-K)",
+    "Receita, EPS, vendas comparáveis",
+    "10 dez 2026"
+   ],
+   [
+    "Costco, dividendo especial",
+    "$30 por ação, recompras",
+    "10 nov 2026"
+   ],
+   [
+    "MarketBeat · Zacks (TradingKey)",
+    "Lucro esperado FY2027 ($22,71)",
+    "antes de 10 dez 2026"
+   ]
+  ]
+ }
+]
